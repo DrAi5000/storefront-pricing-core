@@ -1,5 +1,7 @@
 CURRENCY = "USD"
-TAX_RATE = 0.06
+
+
+TAX_RATE = 0.08
 DISCOUNT_RATE = 0.15
 
 def calculate_total(subtotal: float) -> dict:
