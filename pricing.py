@@ -1,6 +1,8 @@
 CURRENCY = "USD"
+
+
 TAX_RATE = 0.08
-DISCOUNT_RATE = 0.05
+DISCOUNT_RATE = 0.15
 
 def calculate_total(subtotal: float) -> dict:
     discount_amount = round(subtotal * DISCOUNT_RATE, 2)
